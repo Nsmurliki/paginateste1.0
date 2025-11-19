@@ -2,11 +2,25 @@
     background-color: cadetblue;
     border-style: solid;
     padding: 25px;
+    display: inline-block;
 }
 .foto {
     display: inline-block;
-    background-color: bisque;
     width: 250px;
     height: 250px;
     border-radius:250px ;
+    margin: 20px;
+    text-align: center;
+}
+.foto2 {
+    border-radius: 250px;
+    width: 250px;
+    height: 250px;
+    border-radius: 250px;
+    margin-top: 20px;
+    text-align: center;
+}
+.nome {
+    padding: 25px;
+    text-transform: uppercase;
 }
