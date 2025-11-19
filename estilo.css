@@ -42,7 +42,21 @@ fieldset {
 }
 input {
     width: 400px;
+    height: 30px;
+    font-size: 23px;
 }
 label {
+    font-size: 30px;
     padding: 5px;
+}
+button {
+    width: 90px;
+    height: 40px;
+    border-radius: 10px;
+    margin-top: 10px;
+    text-transform: uppercase;
+    font-weight: bold;
+    background-color: rgb(127, 156, 170);
+    border-color: black;
+    border-style: solid;
 }
