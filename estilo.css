@@ -1,8 +1,20 @@
+body {
+    background-color: gray;
+    margin: auto;
+}
+header {
+    background-color: azure;
+    padding: 20px;
+}
+
 .caixa {
     background-color: cadetblue;
     border-style: solid;
     padding: 25px;
+    margin: 10px;
     display: inline-block;
+    border-radius: 60px;
+
 }
 .foto {
     display: inline-block;
@@ -23,4 +35,14 @@
 .nome {
     padding: 25px;
     text-transform: uppercase;
+}
+fieldset {
+    display: flex;
+    flex-direction: column;
+}
+input {
+    width: 400px;
+}
+label {
+    padding: 5px;
 }
