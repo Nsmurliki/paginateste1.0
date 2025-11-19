@@ -1,0 +1,12 @@
+.caixa {
+    background-color: cadetblue;
+    border-style: solid;
+    padding: 25px;
+}
+.foto {
+    display: inline-block;
+    background-color: bisque;
+    width: 250px;
+    height: 250px;
+    border-radius:250px ;
+}
